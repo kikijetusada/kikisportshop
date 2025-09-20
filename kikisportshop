@@ -1,0 +1,197 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiki Sport Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+    }
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 20px auto;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .product {
+      background-color: #fff;
+      width: 30%;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      box-sizing: border-box;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .product h2 {
+      font-size: 20px;
+      margin: 10px 0 5px 0;
+    }
+    .product p {
+      font-size: 14px;
+      margin: 5px 0;
+    }
+    .buy-button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #e67e22;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 10px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #222;
+      color: #fff;
+      margin-top: 20px;
+    }
+    @media(max-width: 900px){
+      .product { width: 45%; }
+    }
+    @media(max-width: 600px){
+      .product { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kiki Sport Shop</h1>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="container" id="shop">
+  <h1>Our Products</h1>
+  <div class="products">
+
+    <!-- Product 1 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Grip Trainer">
+      <h2>Grip Trainer</h2>
+      <p>Strengthen your forearms and hands. Perfect for armwrestling and street workout.</p>
+      <p>Price: 15€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE1" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Wrist Wraps">
+      <h2>Wrist Wraps</h2>
+      <p>Protect and stabilize your wrists during MMA or heavy lifting.</p>
+      <p>Price: 10€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE2" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Kiki Sport T-Shirt">
+      <h2>Kiki Sport T-Shirt</h2>
+      <p>Comfortable t-shirt with Kiki Sport logo. Great for training or streetwear.</p>
+      <p>Price: 20€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE3" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="MMA Gloves">
+      <h2>MMA Gloves</h2>
+      <p>For sparring and gym training. Maximum protection and power.</p>
+      <p>Price: 25€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE4" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Resistance Band">
+      <h2>Resistance Band</h2>
+      <p>Train arms, shoulders, and chest. Perfect for pull-ups and push-ups.</p>
+      <p>Price: 12€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE5" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Forearm Exerciser">
+      <h2>Forearm Exerciser</h2>
+      <p>Essential for strong forearms and grip. Must-have for armwrestlers.</p>
+      <p>Price: 18€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE6" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Grip Strengthener">
+      <h2>Grip Strengthener</h2>
+      <p>Improve your hand grip for armwrestling and gym workouts.</p>
+      <p>Price: 15€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE7" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Gym Gloves">
+      <h2>Gym Gloves</h2>
+      <p>Protect your palms during heavy lifts and intense workouts.</p>
+      <p>Price: 12€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE8" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Wrist Wraps Pro">
+      <h2>Wrist Wraps Pro</h2>
+      <p>Maximum wrist stability for heavy lifting or competitive armwrestling.</p>
+      <p>Price: 10€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE9" class="buy-button">Buy Now</a>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200" alt="Sports Shaker">
+      <h2>Sports Shaker</h2>
+      <p>Mix protein or supplements before and after workouts.</p>
+      <p>Price: 8€</p>
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EXAMPLE10" class="buy-button">Buy Now</a>
+    </div>
+
+  </div>
+</div>
+
+<footer id="contact">
+  <p>Contact: kiki@sportshop.com | Instagram: @kikisport</p>
+  <p>&copy; 2025 Kiki Sport Shop</p>
+</footer>
+
+</body>
+</html>
+
